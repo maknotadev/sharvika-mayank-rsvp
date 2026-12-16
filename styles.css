@@ -1,0 +1,66 @@
+:root{
+  --sage:#71865d;
+  --sage-dark:#2f604c;
+  --wine:#781c35;
+  --wine-dark:#65172d;
+  --gold:#e4b33e;
+  --gold-deep:#b58a32;
+  --cream:#f8efd9;
+  --cream-muted:#e8ddc2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--cream);color:var(--cream);font-family:"Cormorant Garamond",Georgia,serif}
+main{width:min(100%,760px);margin:0 auto;background:var(--cream)}
+.invite-page{padding:0 0 14px;background:var(--cream);text-align:center}
+.invite-page img{display:block;width:100%;height:auto}
+.rsvp-link{display:inline-flex;gap:12px;align-items:center;margin:14px auto 0;padding:11px 34px;border:1px solid var(--gold-deep);background:var(--sage-dark);color:var(--cream);font:600 12px "DM Sans",sans-serif;letter-spacing:.2em;text-decoration:none}
+.rsvp-page{padding:0 0 14px;background:var(--cream)}
+.identity-panel{position:relative;margin:0 0 12px;padding:34px 22px 30px;text-align:center;background:var(--sage-dark);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-8px;min-height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.monogram{font-size:clamp(76px,17vw,112px);line-height:.95;font-weight:500;letter-spacing:-.06em;color:var(--cream)}
+.monogram span{font-family:"Great Vibes",cursive;color:var(--gold);font-size:.86em;margin:0 .04em}
+.couple-names{font:italic 30px "Cormorant Garamond",serif;margin-top:16px;color:var(--cream-muted)}
+.divider{display:flex;align-items:center;gap:12px;width:210px;margin:18px auto;color:var(--gold);font-size:12px}
+.divider:before,.divider:after{content:"";height:1px;background:var(--gold);flex:1}
+.date{font-size:34px;font-weight:600;letter-spacing:.02em;color:var(--cream)}
+.venue{font:600 13px "DM Sans",sans-serif;letter-spacing:.22em;color:var(--gold);margin-top:8px}
+.form-panel{position:relative;margin:0 0 12px;padding:34px 22px;background-color:var(--wine);background-image:radial-gradient(#d7a13c55 1px,transparent 1.2px);background-size:18px 18px;border:1px solid var(--gold-deep);outline:1px solid var(--gold-deep);outline-offset:-8px}
+.form-inner{max-width:580px;margin:0 auto}
+h1{font-size:clamp(38px,8vw,52px);line-height:1.05;font-weight:600;text-align:center;margin:12px 0 12px;color:var(--cream)}
+.intro{text-align:center;font-size:20px;line-height:1.35;margin:0 auto 30px;max-width:540px;color:var(--cream-muted)}
+form{font-family:"DM Sans",sans-serif}
+.field-label,legend{display:block;color:var(--gold);font:700 13px "DM Sans",sans-serif;letter-spacing:.12em;margin:21px 0 9px}
+input[type=text],textarea{width:100%;border:1px solid #e6d8b7;border-radius:3px;background:#fff8e9;color:#3d342b;padding:15px 16px;font:16px "DM Sans",sans-serif;outline:none}
+input[type=text]{min-height:52px}
+textarea{min-height:112px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:2px}
+.guest-label{margin-top:22px}
+.counter{display:flex;width:188px;height:54px;border:1px solid #e5d4ad;border-radius:3px;overflow:hidden;background:#fff8e9;color:#3b3028}
+.counter-btn{width:56px;border:0;border-radius:0;margin:0;padding:0;background:#fff8e9;color:#6b2537;font:25px "Cormorant Garamond",serif;cursor:pointer}
+.counter-btn:first-child,.counter output{border-right:1px solid #d8c49b}
+.counter output{flex:1;display:grid;place-items:center;font:600 19px "Cormorant Garamond",serif}
+.helper{font:12px "DM Sans",sans-serif;color:#e8d5c8;margin:8px 0 0}
+fieldset{border:0;padding:0;margin:24px 0 0;min-width:0}
+legend{padding:0;margin-bottom:10px}
+.attendance-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.attendance-card{min-height:88px;border:1px solid var(--gold-deep);border-radius:3px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:10px 8px;text-align:center;cursor:pointer;color:var(--cream);transition:background .15s,border-color .15s}
+.attendance-card input{position:absolute;opacity:0;pointer-events:none}
+.attendance-card.selected{background:var(--gold);border-color:var(--gold);color:var(--wine-dark)}
+.attendance-card:focus-within{outline:2px solid var(--cream);outline-offset:3px}
+.choice-title{font:600 25px "Cormorant Garamond",serif}
+.choice-subtitle{font:600 10px "DM Sans",sans-serif;letter-spacing:.14em;margin-top:3px}
+.note-label{margin-top:24px}
+.note-label em{font:italic 14px "Cormorant Garamond",serif;letter-spacing:0;text-transform:none;color:var(--cream-muted)}
+.submit-btn{width:100%;margin-top:24px;min-height:56px;border:1px solid var(--gold);border-radius:3px;background:var(--gold);color:var(--wine-dark);font:700 13px "DM Sans",sans-serif;letter-spacing:.18em;cursor:pointer}
+.submit-btn:hover{background:#efc65e}
+.submit-btn:disabled{opacity:.65;cursor:wait}
+.privacy-note{text-align:center;font:11px/1.5 "DM Sans",sans-serif;color:#e7c9c3;margin:12px 0 0}
+.form-message{text-align:center;min-height:22px;margin-top:12px;color:#ffe7a9;font:14px "DM Sans",sans-serif}
+.form-message.error{color:#ffd2cf}
+.footer-panel{min-height:150px;padding:27px 18px;text-align:center;background:var(--sage-dark);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-8px;display:flex;flex-direction:column;justify-content:center}
+.footer-names{font:italic 30px "Cormorant Garamond",serif;color:var(--gold)}
+.footer-note{font:14px "DM Sans",sans-serif;color:var(--cream-muted);margin-top:5px}
+.hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+@media(min-width:600px){.identity-panel{min-height:400px}.form-panel{padding:44px 42px}.attendance-card{min-height:92px}}
+@media(max-width:380px){.form-panel{padding:28px 17px}.attendance-options{gap:8px}.choice-title{font-size:22px}.venue{font-size:11px;letter-spacing:.16em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
